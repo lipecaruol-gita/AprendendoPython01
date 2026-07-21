@@ -1,0 +1,2 @@
+https://pypi/project/jupyter
+https://pypi
